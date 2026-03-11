@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RestoPlus — Gestion intelligente de restaurant</title>
+  <meta name="description" content="RestoPlus digitalise votre restaurant : commandes QR, gestion des tables, statistiques en temps réel. Déployé au Sénégal." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+ <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ─── Nav ─────────────────────────────────────────────────── -->
+  <nav>
+    <a href="#" class="nav-logo">
+      <div class="nav-logo-mark">R+</div>
+      <span class="nav-logo-text">Resto<span>Plus</span></span>
+    </a>
+    <div class="nav-links">
+      <a href="#features">Fonctionnalités</a>
+      <a href="#demo">Démo</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+      <a href="https://restoplus-lakora.onrender.com" target="_blank" class="nav-cta">Voir la démo →</a>
+    </div>
+    <button class="nav-mobile-toggle" id="mobileToggle" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div class="nav-mobile-menu" id="mobileMenu">
+    <button class="nav-mobile-close" id="mobileClose">✕</button>
+    <a href="#features" class="mobile-link">Fonctionnalités</a>
+    <a href="#demo" class="mobile-link">Démo</a>
+    <a href="#faq" class="mobile-link">FAQ</a>
+    <a href="#contact" class="mobile-link">Contact</a>
+    <a href="https://restoplus-lakora.onrender.com" target="_blank" style="color:var(--brand-light) !important;">Voir la démo →</a>
+  </div>
+
+  <!-- ─── Hero ─────────────────────────────────────────────────── -->
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-badge">✦ Conçu pour les restaurants africains</div>
+      <h1>Gérez votre restaurant avec <em>intelligence</em></h1>
+      <p class="hero-desc">
+        RestoPlus digitalise votre salle en quelques minutes. Commandes QR, 
+        gestion Kanban des tables, statistiques en temps réel et paiement mobile — 
+        tout dans une interface pensée pour votre équipe.
+      </p>
+      <div class="hero-actions">
+        <a href="https://restoplus-lakora.onrender.com" target="_blank" class="btn-primary">
+          🍽️ Voir La Kora (démo live)
+        </a>
+        <a href="#contact" class="btn-secondary">
+          Demander une instance
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="hero-float left">📱 QR Code généré</div>
+      <div class="hero-mockup">
+        <div class="mockup-bar">
+          <span class="mockup-bar-title">La Kora — Admin</span>
+          <div class="mockup-bar-dots"><span></span><span></span><span></span></div>
+        </div>
+        <div class="mockup-body">
+          <div class="mockup-kanban">
+            <div>
+              <div class="mockup-col-header">À valider <span class="mockup-col-count">2</span></div>
+              <div class="mockup-card">
+                <div class="mockup-card-table">Table 3</div>
+                <div class="mockup-card-items">Yassa · Thiébou</div>
+                <div class="mockup-card-total">4 500 CFA</div>
+              </div>
+              <div class="mockup-card">
+                <div class="mockup-card-table">Table 7</div>
+                <div class="mockup-card-items">Mafé · Jus Bissap</div>
+                <div class="mockup-card-total">3 200 CFA</div>
+              </div>
+            </div>
+            <div>
+              <div class="mockup-col-header">En prépa <span class="mockup-col-count">1</span></div>
+              <div class="mockup-card green">
+                <div class="mockup-card-table">Table 1</div>
+                <div class="mockup-card-items">Poulet · Thiakry</div>
+                <div class="mockup-card-total">5 800 CFA</div>
+              </div>
+            </div>
+            <div>
+              <div class="mockup-col-header">Prêtes <span class="mockup-col-count">1</span></div>
+              <div class="mockup-card blue">
+                <div class="mockup-card-table">Table 5</div>
+                <div class="mockup-card-items">Riz · Bissap</div>
+                <div class="mockup-card-total">2 900 CFA</div>
+              </div>
+            </div>
+          </div>
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <div class="hero-stat-value">16</div>
+              <div class="hero-stat-label">Commandes / jour</div>
+            </div>
+            <div class="hero-stat">
+              <div class="hero-stat-value">43k</div>
+              <div class="hero-stat-label">CFA encaissés</div>
+            </div>
+            <div class="hero-stat">
+              <div class="hero-stat-value">10</div>
+              <div class="hero-stat-label">Tables actives</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-float right">✅ Commande acceptée</div>
+    </div>
+  </section>
+
+  <hr class="section-divider" />
+
+  <!-- ─── Features ─────────────────────────────────────────────── -->
+  <section class="features" id="features">
+    <p class="section-eyebrow reveal">Ce que RestoPlus fait pour vous</p>
+    <h2 class="section-title reveal">Tout ce dont votre restaurant a besoin</h2>
+    <p class="section-desc reveal">Une solution complète, sans matériel supplémentaire. Fonctionne sur n'importe quel smartphone.</p>
+
+    <div class="features-grid">
+
+      <div class="feature-card reveal">
+        <div class="feature-icon">📱</div>
+        <h3 class="feature-title">Commande par QR Code</h3>
+        <p class="feature-desc">Le client scanne le QR de sa table, choisit ses plats et envoie sa commande. Zéro contact, zéro erreur de transmission.</p>
+      </div>
+
+      <div class="feature-card reveal">
+        <div class="feature-icon">🗂️</div>
+        <h3 class="feature-title">Kanban en temps réel</h3>
+        <p class="feature-desc">Visualisez toutes les commandes en cours sur un tableau Kanban : À valider → En préparation → Prêt → Servi.</p>
+      </div>
+
+      <div class="feature-card reveal">
+        <div class="feature-icon">🔔</div>
+        <h3 class="feature-title">Notifications client</h3>
+        <p class="feature-desc">Le client est notifié à chaque changement de statut — son téléphone bipe même si l'app est en arrière-plan.</p>
+      </div>
+
+      <div class="feature-card reveal">
+        <div class="feature-icon">📊</div>
+        <h3 class="feature-title">Statistiques & revenus</h3>
+        <p class="feature-desc">Tableau de bord financier avec courbes jour/semaine/mois/année. Export Excel en un clic pour votre comptabilité.</p>
+      </div>
+
+      <div class="feature-card reveal">
+        <div class="feature-icon">🔗</div>
+        <h3 class="feature-title">Fusion de commandes</h3>
+        <p class="feature-desc">Plusieurs clients à la même table ? Le serveur peut fusionner les tickets en un seul QR pour simplifier l'encaissement.</p>
+      </div>
+
+      <div class="feature-card reveal">
+        <div class="feature-icon">💳</div>
+        <h3 class="feature-title">Paiement mobile</h3>
+        <p class="feature-desc">Wave, Orange Money, espèces ou carte. Le statut de paiement est visible en temps réel côté admin.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ─── Demo Banner ───────────────────────────────────────────── -->
+  <section class="demo-banner" id="demo">
+    <div class="demo-banner-inner">
+      <h2>Voyez RestoPlus en action sur <em>La Kora</em></h2>
+      <p>La Kora est notre restaurant démo déployé en production sur Render. Scannez, commandez, suivez votre ticket — tout fonctionne pour de vrai.</p>
+      <div class="demo-banner-actions">
+        <a href="https://restoplus-lakora.onrender.com" target="_blank" class="btn-demo">
+          🍽️ Ouvrir La Kora
+        </a>
+        <a href="#contact" class="btn-contact">
+          ✉️ Demander mon instance
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FAQ ──────────────────────────────────────────────────── -->
+  <section class="faq" id="faq">
+    <p class="section-eyebrow reveal">Questions fréquentes</p>
+    <h2 class="section-title reveal">Tout ce que vous voulez savoir</h2>
+
+    <div class="faq-list">
+
+      <div class="faq-item reveal">
+        <button class="faq-question">
+          Mon restaurant a besoin de quel matériel ?
+          <span class="faq-chevron">▾</span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            Aucun matériel spécifique. RestoPlus fonctionne sur n'importe quel smartphone, tablette ou ordinateur avec un navigateur moderne. Il suffit d'imprimer les QR codes de table et de les coller sur les tables.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item reveal">
+        <button class="faq-question">
+          Est-ce que RestoPlus fonctionne sans Internet ?
+          <span class="faq-chevron">▾</span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            RestoPlus est une PWA (Progressive Web App) — elle se charge très rapidement sur mobile. Une connexion internet est nécessaire pour synchroniser les commandes en temps réel, mais l'interface reste fluide même avec une connexion 3G.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item reveal">
+        <button class="faq-question">
+          Comment obtenir mon instance RestoPlus ?
+          <span class="faq-chevron">▾</span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            Remplissez le formulaire de contact ci-dessous. Nous configurons votre instance avec votre branding (nom, couleurs, menu) et la déployons sur votre propre URL en moins de 48h.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item reveal">
+        <button class="faq-question">
+          Les données de mon restaurant sont-elles sécurisées ?
+          <span class="faq-chevron">▾</span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            Oui. Chaque instance a sa propre base de données MongoDB isolée. Les communications sont chiffrées HTTPS. Les accès admin sont protégés par JWT avec refresh token.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item reveal">
+        <button class="faq-question">
+          Peut-on personnaliser le menu et les couleurs ?
+          <span class="faq-chevron">▾</span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            Entièrement. Le menu (plats, photos, prix, catégories), les couleurs, le logo et le nom du restaurant sont configurés pour chaque instance. Aucune ligne de code à modifier par le restaurateur.
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ─── Contact ───────────────────────────────────────────────── -->
+  <section class="contact" id="contact">
+    <div class="contact-inner">
+      <h2 class="reveal">Demander votre instance</h2>
+      <p class="reveal">Remplissez ce formulaire et nous vous recontactons sous 24h.</p>
+
+      <form class="contact-form reveal" id="contactForm">
+        <div class="contact-row">
+          <input type="text" placeholder="Nom du restaurant *" required id="cf-name" />
+          <input type="text" placeholder="Votre prénom *" required id="cf-prenom" />
+        </div>
+        <input type="email" placeholder="Email *" required id="cf-email" />
+        <input type="tel"   placeholder="WhatsApp / Téléphone" id="cf-phone" />
+        <select id="cf-city">
+          <option value="">Ville</option>
+          <option>Dakar</option>
+          <option>Thiès</option>
+          <option>Saint-Louis</option>
+          <option>Ziguinchor</option>
+          <option>Autre</option>
+        </select>
+        <textarea placeholder="Décrivez votre restaurant (nombre de tables, type de cuisine...)" id="cf-msg"></textarea>
+        <button type="submit" class="contact-submit">Envoyer la demande →</button>
+        <div class="contact-success" id="contactSuccess">
+          ✅ Message envoyé ! Nous vous recontactons sous 24h.
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ─── Footer ────────────────────────────────────────────────── -->
+  <footer>
+    <a href="#" class="footer-logo">
+      <div class="footer-logo-mark">R+</div>
+      <span class="footer-logo-text">RestoPlus</span>
+    </a>
+    <span class="footer-copy">© 2026 RestoPlus — Tous droits réservés</span>
+    <div class="footer-links">
+      <a href="https://restoplus-lakora.onrender.com" target="_blank">Démo La Kora</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
